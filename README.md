@@ -1,1 +1,1 @@
-# mushaf-prvacy
+# mushaf-privacy
